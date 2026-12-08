@@ -1,0 +1,15 @@
+{
+  "name": "halcy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Halcy by El Mehdi: clothing store with 100 products, colour and size filters, a bag and Shopify checkout",
+  "author": "El Mehdi Sekrare",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs 5345 dist",
+    "csv": "node scripts/shopify-csv.mjs",
+    "check-store": "node scripts/shopify-check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

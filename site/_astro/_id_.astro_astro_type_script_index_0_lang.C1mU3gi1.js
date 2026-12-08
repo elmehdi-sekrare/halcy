@@ -1,0 +1,1 @@
+import{t as e}from"./site.S2CF76_7.js";document.querySelectorAll(`[data-demo]`).forEach(t=>t.addEventListener(`click`,()=>{document.querySelector(`.acts .ok`).textContent=e.demo.enabled?`This is a demonstration store, so returns are switched off. On the live store we email you a prepaid label straight away.`:``}));

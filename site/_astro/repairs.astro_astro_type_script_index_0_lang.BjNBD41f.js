@@ -1,0 +1,1 @@
+import{t as e}from"./acctforms.PpGT_d_H.js";e({repair:`This is a demonstration store, so no repair was booked. On the live store we email you the mill’s address and a repair number within a few minutes.`});

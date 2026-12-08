@@ -1,0 +1,1 @@
+import{t as e}from"./acctforms.PpGT_d_H.js";e({details:`This is a demonstration store, so changes are not saved.`,password:`This is a demonstration store, so passwords cannot be changed.`});
